@@ -679,6 +679,8 @@ I1,Serie A,Italy,2026-27,2026-11-29,11:30,Udinese,Fiorentina,1.0,0.0,H,1.0,0.0,1
 I1,Serie A,Italy,2026-27,2026-11-29,14:00,Sassuolo,Napoli,0.0,0.0,D,0.0,0.0,0.0,True,11,21,1,8,1,10,2,1,0,0,9,8,4.49,4.0,1.69,1.6,2.26,4.75,4.2,1.67,1.57,2.38
 I1,Serie A,Italy,2026-27,2026-11-29,17:00,Roma,Monza,4.0,0.0,H,3.0,0.0,4.0,False,19,15,8,3,3,4,2,1,0,0,9,8,1.25,6.6,9.25,1.3,3.36,1.18,7.0,15.0,1.33,3.4
 I1,Serie A,Italy,2026-27,2026-11-29,19:45,Como,Juventus,3.0,0.0,H,1.0,0.0,3.0,False,18,6,8,1,11,3,2,0,0,1,8,6,1.88,3.47,4.17,1.87,1.88,1.91,3.6,4.0,1.8,2.0
+I1,Serie A,Italy,2026-27,2026-11-30,17:30,Lecce,Atalanta,1.0,2.0,A,1.0,2.0,3.0,False,20,8,8,4,10,2,3,1,0,0,13,10,4.15,4.06,1.74,1.44,2.68,4.2,3.6,1.85,1.62,2.3
+I1,Serie A,Italy,2026-27,2026-11-30,19:45,Cagliari,Milan,0.0,1.0,A,0.0,1.0,1.0,False,13,14,3,4,2,7,2,1,0,0,9,11,4.74,3.76,1.71,1.77,1.99,5.0,3.75,1.7,1.91,1.91
 SP1,La Liga,Spain,2026-27,2026-08-15,18:30,Alaves,Getafe,3.0,0.0,H,0.0,0.0,3.0,False,18,6,8,2,5,3,4,3,0,1,16,13,2.32,2.76,3.75,3.32,1.32,2.35,2.8,3.75,3.2,1.36
 SP1,La Liga,Spain,2026-27,2026-08-15,20:30,Sevilla,Vallecano,2.0,1.0,H,0.0,1.0,3.0,False,13,6,4,3,1,2,4,4,1,0,18,18,2.49,2.92,3.19,2.53,1.5,2.3,3.1,3.4,2.3,1.62
 SP1,La Liga,Spain,2026-27,2026-08-16,16:00,Santander,Villarreal,2.0,2.0,D,2.0,2.0,4.0,False,17,12,3,7,6,10,2,4,0,0,14,14,3.69,3.77,1.92,1.52,2.47,3.2,3.6,2.15,1.8,2.0
@@ -817,6 +819,7 @@ SP1,La Liga,Spain,2026-27,2026-11-29,13:00,Valencia,Osasuna,1.0,1.0,D,0.0,0.0,2.
 SP1,La Liga,Spain,2026-27,2026-11-29,15:15,La Coruna,Barcelona,1.0,5.0,A,1.0,2.0,6.0,False,7,23,5,12,4,8,1,2,0,0,15,8,9.69,7.01,1.23,1.25,3.7,11.0,7.5,1.2,1.25,4.0
 SP1,La Liga,Spain,2026-27,2026-11-29,17:30,Celta,Villarreal,1.0,2.0,A,1.0,1.0,3.0,False,11,5,3,2,3,2,1,6,0,0,14,15,2.44,3.4,2.79,1.74,2.01,2.8,3.4,2.5,1.73,2.1
 SP1,La Liga,Spain,2026-27,2026-11-29,20:00,Sociedad,Sevilla,2.0,4.0,A,0.0,2.0,6.0,False,20,9,9,7,2,3,1,4,0,0,7,14,2.08,3.56,3.3,1.66,2.15,2.1,3.5,3.25,1.8,2.0
+SP1,La Liga,Spain,2026-27,2026-11-30,20:00,Espanol,Getafe,0.0,0.0,D,0.0,0.0,0.0,True,12,11,3,3,4,3,2,3,0,0,12,20,2.04,3.1,3.92,2.34,1.55,2.05,3.2,4.0,2.5,1.53
 F1,Ligue 1,France,2026-27,2026-08-21,19:45,Marseille,Strasbourg,4.0,0.0,H,0.0,0.0,4.0,False,14,5,8,2,3,4,1,2,0,1,6,12,1.73,4.02,4.25,1.51,2.46,1.73,4.1,4.33,1.57,2.38
 F1,Ligue 1,France,2026-27,2026-08-22,16:15,Lens,Auxerre,5.0,2.0,H,1.0,0.0,7.0,False,12,10,9,4,4,7,1,1,0,1,6,21,1.44,4.56,6.9,1.65,2.17,1.55,4.5,5.25,1.67,2.2
 F1,Ligue 1,France,2026-27,2026-08-22,19:45,Le Mans,Brest,2.0,2.0,D,1.0,1.0,4.0,False,8,26,5,7,1,10,1,1,0,0,14,12,2.5,3.32,2.76,1.9,1.84,2.55,3.4,2.7,1.88,1.98
@@ -1273,6 +1276,8 @@ P1,Primeira Liga,Portugal,2026-27,2026-11-28,18:00,Academico Viseu,Alverca,1.0,2
 P1,Primeira Liga,Portugal,2026-27,2026-11-28,20:30,Guimaraes,Estrela,1.0,1.0,D,1.0,1.0,2.0,False,17,6,6,2,8,3,6,5,0,1,16,15,1.93,3.5,3.68,1.73,2.01,1.62,3.75,5.0,1.85,1.95
 P1,Primeira Liga,Portugal,2026-27,2026-11-29,18:00,Gil Vicente,Estoril,4.0,1.0,H,1.0,0.0,5.0,False,14,11,7,4,3,6,3,1,0,0,15,13,1.75,3.63,4.37,1.86,1.87,1.76,3.6,4.33,1.95,1.85
 P1,Primeira Liga,Portugal,2026-27,2026-11-29,20:30,Porto,Sp Lisbon,2.0,0.0,H,2.0,0.0,2.0,False,16,8,7,3,2,4,2,1,0,0,16,12,1.88,3.46,3.93,1.8,1.94,1.86,3.5,3.9,1.85,1.95
+P1,Primeira Liga,Portugal,2026-27,2026-11-30,20:15,Benfica,Famalicao,4.0,0.0,H,1.0,0.0,4.0,False,24,6,8,1,9,3,0,2,0,0,9,12,1.16,7.46,13.47,1.37,2.94,1.15,7.0,13.0,1.44,2.7
+P1,Primeira Liga,Portugal,2026-27,2026-11-30,20:15,Casa Pia,Sp Braga,1.0,1.0,D,1.0,0.0,2.0,False,10,22,4,4,2,12,3,2,1,1,9,14,6.77,4.21,1.45,1.91,1.82,7.0,4.0,1.45,1.95,1.85
 T1,Super Lig,Turkey,2026-27,2026-08-14,19:30,Galatasaray,Corum,2.0,2.0,D,0.0,0.0,4.0,False,38,8,13,3,8,1,1,0,0,1,11,6,1.34,4.91,7.65,1.52,2.39,1.25,5.75,9.0,1.53,2.4
 T1,Super Lig,Turkey,2026-27,2026-08-15,17:00,Kasimpasa,Trabzonspor,1.0,1.0,D,0.0,1.0,2.0,False,9,13,4,5,3,10,2,0,0,0,17,9,3.72,3.41,1.92,1.86,1.86,4.2,3.75,1.76,1.8,2.0
 T1,Super Lig,Turkey,2026-27,2026-08-15,17:00,Konyaspor,Rizespor,0.0,1.0,A,0.0,0.0,1.0,False,7,14,3,5,1,7,1,4,0,0,12,11,2.34,3.17,2.94,1.88,1.83,2.35,3.4,2.82,1.85,1.95
@@ -1388,6 +1393,8 @@ T1,Super Lig,Turkey,2026-27,2026-11-28,16:00,Gaziantep,Amedspor,1.0,2.0,A,0.0,0.
 T1,Super Lig,Turkey,2026-27,2026-11-29,10:30,Corum,Kocaelispor,0.0,1.0,A,0.0,1.0,1.0,False,11,12,1,2,7,2,2,3,0,0,16,15,1.98,3.33,3.58,1.88,1.84,1.81,3.3,3.9,1.95,1.85
 T1,Super Lig,Turkey,2026-27,2026-11-29,13:00,Eyupspor,Buyuksehyr,1.0,5.0,A,1.0,3.0,6.0,False,10,11,2,6,5,7,0,1,0,0,9,11,8.33,5.49,1.28,1.42,2.69,6.25,4.33,1.41,1.57,2.35
 T1,Super Lig,Turkey,2026-27,2026-11-29,16:00,Fenerbahce,Erzurumspor,3.0,0.0,H,0.0,0.0,3.0,False,28,3,10,0,11,0,0,1,0,0,12,11,1.22,5.9,10.68,1.5,2.46,1.22,5.25,10.0,1.57,2.35
+T1,Super Lig,Turkey,2026-27,2026-11-30,16:00,Goztep,Trabzonspor,0.0,1.0,A,0.0,0.0,1.0,False,17,12,7,6,10,5,2,1,0,0,18,8,3.2,3.49,2.06,1.66,2.11,3.1,3.6,2.0,1.6,2.3
+T1,Super Lig,Turkey,2026-27,2026-11-30,18:00,Besiktas,Galatasaray,1.0,1.0,D,1.0,1.0,2.0,False,12,11,5,3,3,1,2,3,0,0,18,17,1.99,3.57,3.31,1.65,2.13,2.0,4.0,2.87,1.48,2.6
 G1,Super League,Greece,2026-27,2026-08-22,18:00,AEK,Iraklis,4.0,0.0,H,2.0,0.0,4.0,False,24,7,11,1,5,2,1,0,0,0,19,17,1.18,6.0,13.25,1.58,2.25,1.17,6.5,13.0,1.53,2.4
 G1,Super League,Greece,2026-27,2026-08-22,18:00,Kalamata,Aris,2.0,3.0,A,1.0,1.0,5.0,False,7,19,3,7,1,10,3,3,1,0,15,23,3.33,3.0,2.16,2.26,1.57,3.4,3.0,2.25,2.3,1.6
 G1,Super League,Greece,2026-27,2026-08-22,19:30,Olympiakos,Atromitos,1.0,0.0,H,0.0,0.0,1.0,False,26,8,10,1,14,4,3,6,1,0,14,14,1.2,5.73,13.08,1.69,2.06,1.22,5.5,12.0,1.7,2.1
@@ -2062,6 +2069,10 @@ ARG,Liga Profesional,Argentina,2026,2026-11-22,22:00,River Plate,Lanus,3.0,1.0,H
 ARG,Liga Profesional,Argentina,2026,2026-11-23,01:00,Instituto,Huracan,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,2.06,2.93,3.95,,,,,,,
 ARG,Liga Profesional,Argentina,2026,2026-11-23,20:00,Gimnasia L.P.,Newells Old Boys,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.16,3.05,3.44,,,,,,,
 ARG,Liga Profesional,Argentina,2026,2026-11-26,00:00,Boca Juniors,Ind. Rivadavia,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.39,4.36,7.83,,,,,,,
+ARG,Liga Profesional,Argentina,2026,2026-11-28,23:00,Velez Sarsfield,Independiente,0.0,0.0,D,,,0.0,True,,,,,,,,,,,,,2.09,3.12,3.54,,,,,,,
+ARG,Liga Profesional,Argentina,2026,2026-11-29,01:00,Instituto,River Plate,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,4.02,3.07,1.97,,,,,,,
+ARG,Liga Profesional,Argentina,2026,2026-11-29,20:00,Rosario Central,Barracas Central,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,1.47,3.95,6.89,,,,,,,
+ARG,Liga Profesional,Argentina,2026,2026-11-29,23:30,Boca Juniors,Gimnasia L.P.,0.0,0.0,D,,,0.0,True,,,,,,,,,,,,,1.37,4.42,7.8,,,,,,,
 AUT,Bundesliga,Austria,2026/2027,2026-07-31,18:30,LASK,Grazer AK,3.0,0.0,H,,,3.0,False,,,,,,,,,,,,,1.5,4.16,5.41,,,,,,,
 AUT,Bundesliga,Austria,2026/2027,2026-08-01,16:00,Tirol,Sturm Graz,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,4.06,3.58,1.78,,,,,,,
 AUT,Bundesliga,Austria,2026/2027,2026-08-01,18:30,Salzburg,Hartberg,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,1.28,5.19,8.44,,,,,,,
@@ -2140,6 +2151,12 @@ AUT,Bundesliga,Austria,2026/2027,2026-11-21,18:30,Grazer AK,SK Rapid,0.0,3.0,A,,
 AUT,Bundesliga,Austria,2026/2027,2026-11-22,13:30,Altach,Sturm Graz,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,3.21,3.41,2.05,,,,,,,
 AUT,Bundesliga,Austria,2026/2027,2026-11-22,13:30,Wolfsberger AC,Ried,1.0,2.0,A,,,3.0,False,,,,,,,,,,,,,2.94,3.58,2.11,,,,,,,
 AUT,Bundesliga,Austria,2026/2027,2026-11-22,16:00,Austria Vienna,Salzburg,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,4.16,3.88,1.68,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-27,18:30,Grazer AK,Altach,2.0,3.0,A,,,5.0,False,,,,,,,,,,,,,2.89,3.27,2.28,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-28,16:00,Austria Vienna,Wolfsberger AC,4.0,1.0,H,,,5.0,False,,,,,,,,,,,,,1.65,3.72,4.64,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-28,18:30,A. Lustenau,SK Rapid,2.0,3.0,A,,,5.0,False,,,,,,,,,,,,,7.74,5.33,1.29,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-29,13:30,Ried,Hartberg,0.0,0.0,D,,,0.0,True,,,,,,,,,,,,,2.21,3.54,2.77,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-29,13:30,Sturm Graz,Tirol,1.0,2.0,A,,,3.0,False,,,,,,,,,,,,,1.59,3.98,4.7,,,,,,,
+AUT,Bundesliga,Austria,2026/2027,2026-11-29,16:00,Salzburg,LASK,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,2.21,3.64,2.75,,,,,,,
 BRA,Serie A,Brazil,2026,2026-01-28,22:00,Atletico-MG,Palmeiras,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.99,3.06,2.42,,,,,,,
 BRA,Serie A,Brazil,2026,2026-01-28,22:00,Coritiba,Bragantino,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.62,2.91,2.87,,,,,,,
 BRA,Serie A,Brazil,2026,2026-01-28,22:00,Internacional,Athletico-PR,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,1.97,3.21,3.93,,,,,,,
@@ -2502,6 +2519,14 @@ BRA,Serie A,Brazil,2026,2026-11-24,00:00,Santos,Gremio,0.0,2.0,A,,,2.0,False,,,,
 BRA,Serie A,Brazil,2026,2026-11-24,21:00,Chapecoense-SC,Palmeiras,3.0,0.0,H,,,3.0,False,,,,,,,,,,,,,3.3,3.57,2.04,,,,,,,
 BRA,Serie A,Brazil,2026,2026-11-25,23:00,Atletico-MG,Corinthians,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,2.62,3.18,2.64,,,,,,,
 BRA,Serie A,Brazil,2026,2026-11-26,23:00,Sao Paulo,Remo,3.0,1.0,H,,,4.0,False,,,,,,,,,,,,,1.4,4.38,7.69,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-27,23:00,Fluminense,Cruzeiro,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,1.8,3.51,4.2,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,00:00,Botafogo RJ,Bahia,1.0,2.0,A,,,3.0,False,,,,,,,,,,,,,1.99,3.67,3.32,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,19:00,Coritiba,Flamengo RJ,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,4.24,3.65,1.77,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,19:00,Vitoria,Santos,2.0,3.0,A,,,5.0,False,,,,,,,,,,,,,3.02,3.49,2.2,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,21:30,Corinthians,Gremio,3.0,1.0,H,,,4.0,False,,,,,,,,,,,,,1.6,3.71,5.56,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,21:30,Internacional,Bragantino,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,2.01,3.53,3.41,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,21:30,Mirassol,Athletico-PR,3.0,0.0,H,,,3.0,False,,,,,,,,,,,,,1.95,3.35,3.81,,,,,,,
+BRA,Serie A,Brazil,2026,2026-11-29,22:30,Atletico-MG,Vasco,0.0,2.0,A,,,2.0,False,,,,,,,,,,,,,2.3,3.34,2.94,,,,,,,
 MEX,Liga MX,Mexico,2026/2027,2026-07-17,02:00,Necaxa,Atlante,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,1.85,3.54,3.7,,,,,,,
 MEX,Liga MX,Mexico,2026/2027,2026-07-17,04:10,Club Tijuana,Tigres UANL,3.0,1.0,H,,,4.0,False,,,,,,,,,,,,,3.37,3.32,2.01,,,,,,,
 MEX,Liga MX,Mexico,2026/2027,2026-07-18,02:00,Atl. San Luis,Cruz Azul,2.0,3.0,A,,,5.0,False,,,,,,,,,,,,,4.61,3.77,1.63,,,,,,,
@@ -2659,6 +2684,10 @@ MEX,Liga MX,Mexico,2026/2027,2026-11-26,01:00,Toluca,Atlas,2.0,0.0,H,,,2.0,False
 MEX,Liga MX,Mexico,2026/2027,2026-11-26,03:10,Monterrey,Club America,0.0,0.0,D,,,0.0,True,,,,,,,,,,,,,2.08,3.32,3.25,,,,,,,
 MEX,Liga MX,Mexico,2026/2027,2026-11-27,01:00,Pachuca,Guadalajara Chivas,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,3.0,3.1,2.3,,,,,,,
 MEX,Liga MX,Mexico,2026/2027,2026-11-27,03:10,Club Leon,Cruz Azul,0.0,4.0,A,,,4.0,False,,,,,,,,,,,,,3.22,3.37,2.07,,,,,,,
+MEX,Liga MX,Mexico,2026/2027,2026-11-29,01:00,Atlas,Toluca,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.86,3.69,2.12,,,,,,,
+MEX,Liga MX,Mexico,2026/2027,2026-11-29,03:10,Club America,Monterrey,0.0,2.0,A,,,2.0,False,,,,,,,,,,,,,1.91,3.41,3.68,,,,,,,
+MEX,Liga MX,Mexico,2026/2027,2026-11-30,01:07,Guadalajara Chivas,Pachuca,4.0,1.0,H,,,5.0,False,,,,,,,,,,,,,1.54,3.95,5.33,,,,,,,
+MEX,Liga MX,Mexico,2026/2027,2026-11-30,03:00,Cruz Azul,Club Leon,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,1.78,3.61,3.99,,,,,,,
 NOR,Eliteserien,Norway,2026,2026-03-14,15:00,HamKam,Viking,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,4.58,3.73,1.67,,,,,,,
 NOR,Eliteserien,Norway,2026,2026-03-14,17:00,Molde,Rosenborg,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.82,3.65,3.83,,,,,,,
 NOR,Eliteserien,Norway,2026,2026-03-15,13:30,Kristiansund,Brann,3.0,2.0,H,,,5.0,False,,,,,,,,,,,,,5.36,4.1,1.53,,,,,,,
@@ -2875,6 +2904,14 @@ NOR,Eliteserien,Norway,2026,2026-11-22,16:00,Aalesund,Rosenborg,2.0,2.0,D,,,4.0,
 NOR,Eliteserien,Norway,2026,2026-11-22,16:00,KFUM Oslo,Brann,3.0,4.0,A,,,7.0,False,,,,,,,,,,,,,2.73,3.61,2.22,,,,,,,
 NOR,Eliteserien,Norway,2026,2026-11-22,16:00,Kristiansund,Sandefjord,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.64,3.65,2.28,,,,,,,
 NOR,Eliteserien,Norway,2026,2026-11-22,18:15,Sarpsborg 08,Lillestrom,0.0,2.0,A,,,2.0,False,,,,,,,,,,,,,1.91,3.9,3.19,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-28,15:00,Bodo/Glimt,KFUM Oslo,6.0,0.0,H,,,6.0,False,,,,,,,,,,,,,1.06,11.59,21.5,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-28,17:00,Rosenborg,Molde,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,1.59,4.45,4.24,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-29,13:30,Fredrikstad,Aalesund,4.0,3.0,H,,,7.0,False,,,,,,,,,,,,,1.92,3.9,3.17,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-29,16:00,Brann,Kristiansund,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.67,4.24,3.88,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-29,16:00,Sandefjord,Tromso,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.46,3.52,2.49,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-29,16:00,Start,Sarpsborg 08,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,2.87,3.84,2.06,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-29,18:15,Viking,Valerenga,7.0,2.0,H,,,9.0,False,,,,,,,,,,,,,1.25,6.28,7.59,,,,,,,
+NOR,Eliteserien,Norway,2026,2026-11-30,18:00,Lillestrom,HamKam,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.69,3.94,4.03,,,,,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-07-24,17:00,Radomiak Radom,Wieczysta Krakow,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,2.28,3.39,2.73,,,,,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-07-24,19:30,Pogon Szczecin,Legia,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.59,3.24,2.47,,,,,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-07-25,13:45,Jagiellonia,Korona Kielce,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,1.97,3.3,3.48,,,,,,,
@@ -3008,6 +3045,15 @@ POL,Ekstraklasa,Poland,2026/2027,2026-11-22,11:15,Rakow,Widzew Lodz,3.0,1.0,H,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-11-22,13:45,GKS Katowice,Lech Poznan,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.69,3.68,2.22,,,,,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-11-22,16:30,Wisla Plock,Legia,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,3.08,3.26,2.16,,,,,,,
 POL,Ekstraklasa,Poland,2026/2027,2026-11-23,18:00,Wieczysta Krakow,Motor Lublin,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,2.47,3.68,2.38,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-27,17:00,Rakow,Piast Gliwice,1.0,2.0,A,,,3.0,False,,,,,,,,,,,,,1.66,3.96,4.21,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-27,19:30,Gornik Zabrze,Wisla Plock,3.0,2.0,H,,,5.0,False,,,,,,,,,,,,,1.39,4.29,7.08,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-28,13:45,Widzew Lodz,Zaglebie,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.85,3.36,3.9,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-28,16:30,Slask Wroclaw,GKS Katowice,0.0,3.0,A,,,3.0,False,,,,,,,,,,,,,3.0,3.46,2.12,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-28,19:15,Wisla,Motor Lublin,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,1.88,3.59,3.51,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-29,13:45,Lech Poznan,Pogon Szczecin,0.0,3.0,A,,,3.0,False,,,,,,,,,,,,,1.58,4.04,4.64,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-29,16:30,Legia,Wieczysta Krakow,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.5,4.14,5.26,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-29,19:15,Jagiellonia,Radomiak Radom,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,1.7,3.88,4.0,,,,,,,
+POL,Ekstraklasa,Poland,2026/2027,2026-11-30,18:00,Korona Kielce,Cracovia,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.13,3.31,3.1,,,,,,,
 SWZ,Super League,Switzerland,2026/2027,2026-07-25,17:00,Lausanne,Grasshoppers,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,1.62,3.97,4.47,,,,,,,
 SWZ,Super League,Switzerland,2026/2027,2026-07-25,17:00,Servette,Basel,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,1.84,3.76,3.48,,,,,,,
 SWZ,Super League,Switzerland,2026/2027,2026-07-25,19:30,Luzern,Thun,1.0,3.0,A,,,4.0,False,,,,,,,,,,,,,1.76,3.87,3.78,,,,,,,
@@ -3092,6 +3138,12 @@ SWZ,Super League,Switzerland,2026/2027,2026-11-21,19:30,Sion,Servette,2.0,0.0,H,
 SWZ,Super League,Switzerland,2026/2027,2026-11-22,13:00,Zurich,St. Gallen,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,3.22,3.73,1.95,,,,,,,
 SWZ,Super League,Switzerland,2026/2027,2026-11-22,15:30,Basel,Luzern,0.0,2.0,A,,,2.0,False,,,,,,,,,,,,,2.12,3.87,2.76,,,,,,,
 SWZ,Super League,Switzerland,2026/2027,2026-11-22,15:30,Lausanne,Vaduz,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,1.74,4.09,3.67,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-28,17:00,Grasshoppers,Basel,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,3.14,3.62,2.02,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-28,17:00,Vaduz,Zurich,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.18,3.85,2.7,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-28,19:30,Servette,Lausanne,0.0,0.0,D,,,0.0,True,,,,,,,,,,,,,1.8,3.58,3.92,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-29,13:00,Luzern,Lugano,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.36,3.78,2.48,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-29,15:30,Sion,Young Boys,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.29,3.61,2.65,,,,,,,
+SWZ,Super League,Switzerland,2026/2027,2026-11-29,15:30,Thun,St. Gallen,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,2.96,3.72,2.07,,,,,,,
 USA,MLS,USA,2026,2026-02-21,19:30,St. Louis City,Charlotte,1.0,1.0,D,,,2.0,False,,,,,,,,,,,,,2.42,3.49,2.65,,,,,,,
 USA,MLS,USA,2026,2026-02-21,21:45,FC Cincinnati,Atlanta Utd,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.94,3.55,3.57,,,,,,,
 USA,MLS,USA,2026,2026-02-22,00:30,DC United,Philadelphia Union,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,2.98,3.26,2.32,,,,,,,
@@ -3612,3 +3664,11 @@ USA,MLS,USA,2026,2026-11-22,23:30,Chicago Fire,Charlotte,1.0,2.0,A,,,3.0,False,,
 USA,MLS,USA,2026,2026-11-23,01:30,Vancouver Whitecaps,Real Salt Lake,2.0,0.0,H,,,2.0,False,,,,,,,,,,,,,1.4,4.83,5.93,,,,,,,
 USA,MLS,USA,2026,2026-11-24,01:00,St. Louis City,Los Angeles FC,3.0,2.0,H,,,5.0,False,,,,,,,,,,,,,2.72,3.36,2.38,,,,,,,
 USA,MLS,USA,2026,2026-11-25,03:00,San Jose Earthquakes,Houston Dynamo,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,1.88,3.6,3.62,,,,,,,
+USA,MLS,USA,2026,2026-11-28,01:00,Columbus Crew,Inter Miami,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,2.31,3.9,2.52,,,,,,,
+USA,MLS,USA,2026,2026-11-28,03:00,Real Salt Lake,Vancouver Whitecaps,0.0,1.0,A,,,1.0,False,,,,,,,,,,,,,2.74,3.5,2.29,,,,,,,
+USA,MLS,USA,2026,2026-11-28,17:30,Charlotte,Chicago Fire,2.0,1.0,H,,,3.0,False,,,,,,,,,,,,,2.73,3.8,2.19,,,,,,,
+USA,MLS,USA,2026,2026-11-28,19:30,Houston Dynamo,San Jose Earthquakes,3.0,2.0,H,,,5.0,False,,,,,,,,,,,,,2.13,3.33,3.15,,,,,,,
+USA,MLS,USA,2026,2026-11-28,21:30,Philadelphia Union,New England Revolution,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,1.62,4.07,4.53,,,,,,,
+USA,MLS,USA,2026,2026-11-28,23:30,FC Cincinnati,Nashville SC,1.0,0.0,H,,,1.0,False,,,,,,,,,,,,,3.5,3.7,1.88,,,,,,,
+USA,MLS,USA,2026,2026-11-29,01:30,Los Angeles FC,St. Louis City,4.0,1.0,H,,,5.0,False,,,,,,,,,,,,,1.54,4.18,4.98,,,,,,,
+USA,MLS,USA,2026,2026-11-29,03:45,Portland Timbers,FC Dallas,2.0,2.0,D,,,4.0,False,,,,,,,,,,,,,2.31,3.66,2.65,,,,,,,
